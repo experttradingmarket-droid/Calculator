@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Calculator Vault</string>
+    <string name="accessibility_service_description">Used to detect app launches for the App Locker feature.</string>
+</resources>
